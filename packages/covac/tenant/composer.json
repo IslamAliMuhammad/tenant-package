@@ -1,0 +1,21 @@
+{
+    "name": "covac/tenant",
+    "description": "Multi-tenancy package for Covac with separate databases",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Covac\\Tenant\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Covac\\Tenant\\TenantServiceProvider"
+            ]
+        }
+    }
+}
