@@ -3,6 +3,9 @@
 use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 use Livewire\Volt\Volt;
+use Covac\Tenant\Livewire\TenantIndex;
+use Covac\Tenant\Livewire\TenantCreate;
+
 
 Route::get('/', function () {
     return view('welcome');
@@ -30,5 +33,6 @@ Route::middleware(['auth'])->group(function () {
         )
         ->name('two-factor.show');
 });
+
 
 require __DIR__.'/auth.php';
