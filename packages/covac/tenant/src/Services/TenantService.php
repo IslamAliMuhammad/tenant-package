@@ -26,6 +26,7 @@ class TenantService
 
         // Configure and migrate
         $tenant->configure();
+
         Artisan::call('migrate', [
             '--database' => 'tenant',
             '--path' => 'database/migrations',
