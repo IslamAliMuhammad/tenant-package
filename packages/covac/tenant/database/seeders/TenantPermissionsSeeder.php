@@ -30,5 +30,6 @@ class TenantPermissionsSeeder extends Seeder
         // Create Tenant Manager role
         $tenantManager = Role::firstOrCreate(['name' => 'tenant-manager', 'guard_name' => 'web']);
         $tenantManager->givePermissionTo(['view-tenants', 'create-tenants', 'edit-tenants']);
+
     }
 }
